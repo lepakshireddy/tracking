@@ -1,0 +1,15 @@
+{
+  "name": "delivery-fleet-track",
+  "version": "1.0.0",
+  "description": "Build a multintenant SaaS platform for dispatchers to monitor live driver locations, ETAs, order statuses,",
+  "main": "and geofence alerts, while customers receive realntime tracking links. The system ingests frequent",
+  "scripts": {
+    "test": "location updates, pushes events instantly to web/mobile clients, and provides reliable audit trails and"
+  },
+  "repository": {
+    "type": "git",
+    "url": "analytics."
+  },
+  "author": "",
+  "license": "ISC"
+}
